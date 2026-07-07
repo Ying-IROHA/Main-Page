@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>小影的小程序入口</title>
+<link rel="stylesheet" href="./styles.css">
+<script src="./main.js" defer></script>
+</head>
+<body>
+<main class="shell">
+  <header class="top-row">
+    <a class="brand" href="#">
+      <span class="name">小影.</span>
+      <span class="tag">Personal Web Hub</span>
+    </a>
+    <nav class="top-actions" aria-label="外部链接">
+      <a class="icon-btn" href="#" title="GitHub">G</a>
+      <a class="icon-btn" href="#" title="Bilibili">B</a>
+      <a class="icon-btn" href="mailto:bilibilidsmyg@gmail.com" title="邮箱">@</a>
+    </nav>
+  </header>
+
+  <div class="ticker" aria-label="关键词">
+    <div class="ticker-track">
+      <span>我的小程序们</span>
+      <span>网页工具箱</span>
+      <span>持续更新中</span>
+      <span>灵感实验室</span>
+      <span>我的小程序们</span>
+      <span>网页工具箱</span>
+      <span>持续更新中</span>
+      <span>灵感实验室</span>
+    </div>
+  </div>
+
+  <section class="main" aria-labelledby="home-title">
+    <nav class="side" aria-label="主页导航">
+      <a class="nav-card b" href="#apps"><span class="meta">01 <span>→</span></span><span class="label">全部入口</span></a>
+      <a class="nav-card y" href="#apps"><span class="meta">02 <span>→</span></span><span class="label">常用工具</span></a>
+      <a class="nav-card o" href="#about"><span class="meta">03 <span>→</span></span><span class="label">关于这里</span></a>
+      <a class="nav-card g" href="#contact"><span class="meta">04 <span>→</span></span><span class="label">联系我</span></a>
+    </nav>
+
+    <div class="hero" id="about">
+      <span class="eyebrow">欢迎来到我的主页</span>
+      <h1 id="home-title">把零散想法，收进一个入口。</h1>
+      <p class="intro">这里会放我做过的小程序、网页工具和一些正在实验的灵感。页面保持轻一点，打开就能找到入口，之后有新作品也可以直接往下加。</p>
+      <div class="quick-links">
+        <a class="pill primary" href="#apps">查看小程序 <span>→</span></a>
+        <a class="pill" href="mailto:bilibilidsmyg@gmail.com">给我留言</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="app-strip" id="apps" aria-label="小程序入口">
+    <a class="app" href="#">
+      <strong>入口 01</strong>
+      <span>替换成你最常用的小程序名称和链接。</span>
+    </a>
+    <a class="app" href="#">
+      <strong>入口 02</strong>
+      <span>可以放工具、作品、小游戏或收藏页面。</span>
+    </a>
+    <a class="app" href="#">
+      <strong>入口 03</strong>
+      <span>描述保持一句话，主页会更清爽。</span>
+    </a>
+    <a class="app" href="#">
+      <strong>入口 04</strong>
+      <span>后续新增入口时复制这个卡片即可。</span>
+    </a>
+  </section>
+
+  <footer id="contact">
+    <span>© <span data-current-year>2026</span> 小影. All rights reserved.</span>
+    <a href="mailto:bilibilidsmyg@gmail.com">bilibilidsmyg@gmail.com</a>
+  </footer>
+</main>
+</body>
+</html>
